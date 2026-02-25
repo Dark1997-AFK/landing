@@ -1,0 +1,215 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 300;           /* Light por defecto en todo el body */
+  background-color: #f4f6f8;
+  color: #212529;
+}
+
+/* Títulos con peso Medium */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 500;           /* Roboto Medium */
+}
+
+/* ── NAVBAR ──────────────────────────────── */
+.navbar-custom {
+  background-color: #0d1b2a;
+}
+
+.navbar-custom .navbar-brand {
+  font-weight: 500;           /* Roboto Medium */
+  font-size: 1.4rem;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.navbar-custom .navbar-brand span {
+  color: #00b4d8;             /* azul acento */
+}
+
+.navbar-custom .nav-link {
+  color: #adb5bd;
+  font-weight: 300;
+}
+
+.navbar-custom .nav-link:hover {
+  color: #00b4d8;
+}
+
+/* ── HERO ────────────────────────────────── */
+.hero {
+  background-color: #0d1b2a;
+  color: white;
+  /* Mobile First: padding pequeño en móvil */
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2rem;            /* tamaño base en móvil */
+  font-weight: 500;           /* Roboto Medium */
+  margin-bottom: 15px;
+}
+
+/* En pantallas medianas y grandes, el título crece */
+@media (min-width: 768px) {
+  .hero h1 {
+    font-size: 3rem;
+  }
+}
+
+.hero h1 span {
+  color: #00b4d8;
+}
+
+.hero p {
+  font-weight: 300;           /* Roboto Light */
+  color: #adb5bd;
+  font-size: 1rem;
+  max-width: 500px;
+  margin: 0 auto 25px;
+}
+
+.hero .btn-hero {
+  background-color: #00b4d8;
+  color: #0d1b2a;
+  font-weight: 500;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.hero .btn-hero:hover {
+  background-color: #0096b7;
+}
+
+/* ── SECCIÓN DE PRODUCTOS ────────────────── */
+.seccion-productos {
+  /* Mobile First: padding pequeño base */
+  padding: 40px 15px;
+}
+
+@media (min-width: 768px) {
+  .seccion-productos {
+    padding: 60px 20px;
+  }
+}
+
+.seccion-productos h2 {
+  font-weight: 500;           /* Roboto Medium */
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+}
+
+.seccion-productos h2 span {
+  color: #00b4d8;
+}
+
+.seccion-productos .subtitulo {
+  font-weight: 300;           /* Roboto Light */
+  color: #6c757d;
+  margin-bottom: 35px;
+}
+
+/* ── CARD DE PRODUCTO ────────────────────── */
+/*
+  Usamos el componente Card de Bootstrap (.card)
+  y solo agregamos estilos encima para personalizarlo.
+*/
+.card {
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #ffffff;
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+
+/* Área de imagen dentro de la card */
+.card-img-area {
+  background-color: #eef2f5;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card-img-area img {
+  max-height: 180px;
+  max-width: 120%;
+  object-fit: contain;
+}
+
+/* Badge de categoría */
+.badge-categoria {
+  font-size: 0.7rem;
+  font-weight: 500;           /* Roboto Medium */
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 4px 10px;
+  border-radius: 3px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+/* Nombre del producto */
+.card-title {
+  font-weight: 500;           /* Roboto Medium */
+  font-size: 1rem;
+  color: #0d1b2a;
+  margin-bottom: 8px;
+}
+
+/* Descripción */
+.card-text {
+  font-weight: 300;           /* Roboto Light */
+  font-size: 0.85rem;
+  color: #6c757d;
+  line-height: 1.6;
+}
+
+/* Precio */
+.precio {
+  font-weight: 500;           /* Roboto Medium */
+  font-size: 1.2rem;
+  color: #0d1b2a;
+}
+
+/* Botón de la card */
+.btn-card {
+  background-color: transparent;
+  border: 2px solid #00b4d8;
+  color: #00b4d8;
+  font-weight: 500;
+  font-size: 0.82rem;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-card:hover {
+  background-color: #00b4d8;
+  color: #ffffff;
+}
+
+/* ── FOOTER ──────────────────────────────── */
+footer {
+  background-color: #0d1b2a;
+  color: #adb5bd;
+  text-align: center;
+  padding: 30px 20px;
+  font-weight: 300;           /* Roboto Light */
+  font-size: 0.85rem;
+}
+
+footer span {
+  color: #00b4d8;
+  font-weight: 500;
+}
